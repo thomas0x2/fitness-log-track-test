@@ -151,7 +151,7 @@ export default function ProgressScreen() {
           
           {workouts.length === 0 ? (
             <View style={styles.emptyRecords}>
-              <Ionicons name="medal-outline" size={48} color="#333" />
+              <Ionicons name="medal-outline" size={48} color="#9CA3AF" />
               <Text style={styles.emptyRecordsText}>No records yet</Text>
               <Text style={styles.emptyRecordsSubtext}>
                 Complete workouts to start tracking your PRs
@@ -188,7 +188,7 @@ export default function ProgressScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#000",
+    backgroundColor: "#FFFFFF",
   },
   loadingContainer: {
     flex: 1,
@@ -196,7 +196,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   loadingText: {
-    color: "#FF6B35",
+    color: "#1E40AF",
     fontSize: 18,
     fontWeight: "bold",
   },
@@ -208,29 +208,37 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 32,
     fontWeight: "900",
-    color: "#FF6B35",
+    color: "#1E40AF",
     letterSpacing: 2,
   },
   subtitle: {
     fontSize: 14,
     fontWeight: "600",
-    color: "#666",
+    color: "#6B7280",
     letterSpacing: 1,
     marginTop: 4,
   },
   summaryCard: {
-    backgroundColor: "#111",
+    backgroundColor: "#F8FAFC",
     marginHorizontal: 24,
     borderRadius: 16,
     padding: 24,
     marginBottom: 24,
     borderWidth: 1,
-    borderColor: "#222",
+    borderColor: "#E2E8F0",
+    shadowColor: "#000000",
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.05,
+    shadowRadius: 8,
+    elevation: 2,
   },
   cardTitle: {
     fontSize: 14,
     fontWeight: "900",
-    color: "#FFF",
+    color: "#1A1A1A",
     letterSpacing: 1,
     marginBottom: 20,
   },
@@ -244,11 +252,11 @@ const styles = StyleSheet.create({
   summaryNumber: {
     fontSize: 24,
     fontWeight: "900",
-    color: "#FF6B35",
+    color: "#1E40AF",
   },
   summaryLabel: {
     fontSize: 12,
-    color: "#666",
+    color: "#6B7280",
     marginTop: 4,
   },
   positiveChange: {
@@ -258,13 +266,21 @@ const styles = StyleSheet.create({
     color: "#EF4444",
   },
   chartCard: {
-    backgroundColor: "#111",
+    backgroundColor: "#F8FAFC",
     marginHorizontal: 24,
     borderRadius: 16,
     padding: 24,
     marginBottom: 32,
     borderWidth: 1,
-    borderColor: "#222",
+    borderColor: "#E2E8F0",
+    shadowColor: "#000000",
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.05,
+    shadowRadius: 8,
+    elevation: 2,
   },
   chart: {
     flexDirection: "row",
@@ -282,14 +298,14 @@ const styles = StyleSheet.create({
     width: 20,
   },
   chartBar: {
-    backgroundColor: "#FF6B35",
+    backgroundColor: "#1E40AF",
     width: 20,
     borderRadius: 10,
     minHeight: 4,
   },
   chartLabel: {
     fontSize: 10,
-    color: "#666",
+    color: "#6B7280",
     marginTop: 8,
     fontWeight: "600",
   },
@@ -300,25 +316,33 @@ const styles = StyleSheet.create({
   sectionTitle: {
     fontSize: 16,
     fontWeight: "900",
-    color: "#FFF",
+    color: "#1A1A1A",
     letterSpacing: 1,
     marginBottom: 16,
   },
   achievementCard: {
     flexDirection: "row",
-    backgroundColor: "#111",
+    backgroundColor: "#F8FAFC",
     borderRadius: 12,
     padding: 16,
     marginBottom: 12,
     alignItems: "center",
     borderWidth: 1,
-    borderColor: "#222",
+    borderColor: "#E2E8F0",
+    shadowColor: "#000000",
+    shadowOffset: {
+      width: 0,
+      height: 1,
+    },
+    shadowOpacity: 0.03,
+    shadowRadius: 4,
+    elevation: 1,
   },
   achievementIcon: {
     width: 48,
     height: 48,
     borderRadius: 24,
-    backgroundColor: "#222",
+    backgroundColor: "#E2E8F0",
     justifyContent: "center",
     alignItems: "center",
     marginRight: 16,
@@ -329,12 +353,12 @@ const styles = StyleSheet.create({
   achievementTitle: {
     fontSize: 16,
     fontWeight: "700",
-    color: "#FFF",
+    color: "#1A1A1A",
     marginBottom: 4,
   },
   achievementDescription: {
     fontSize: 12,
-    color: "#666",
+    color: "#6B7280",
   },
   recordsSection: {
     paddingHorizontal: 24,
@@ -347,12 +371,12 @@ const styles = StyleSheet.create({
   emptyRecordsText: {
     fontSize: 16,
     fontWeight: "700",
-    color: "#FFF",
+    color: "#1A1A1A",
     marginTop: 16,
   },
   emptyRecordsSubtext: {
     fontSize: 12,
-    color: "#666",
+    color: "#6B7280",
     textAlign: "center",
     marginTop: 8,
   },
@@ -363,20 +387,28 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
-    backgroundColor: "#111",
+    backgroundColor: "#F8FAFC",
     borderRadius: 12,
     padding: 16,
     borderWidth: 1,
-    borderColor: "#222",
+    borderColor: "#E2E8F0",
+    shadowColor: "#000000",
+    shadowOffset: {
+      width: 0,
+      height: 1,
+    },
+    shadowOpacity: 0.03,
+    shadowRadius: 4,
+    elevation: 1,
   },
   recordExercise: {
     fontSize: 14,
     fontWeight: "600",
-    color: "#FFF",
+    color: "#1A1A1A",
   },
   recordValue: {
     fontSize: 16,
     fontWeight: "900",
-    color: "#FF6B35",
+    color: "#1E40AF",
   },
 });

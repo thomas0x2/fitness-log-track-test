@@ -94,7 +94,7 @@ export default function WorkoutsScreen() {
           onPress={handleCreateWorkout}
           disabled={isCreating}
         >
-          <Ionicons name="add" size={24} color="#000" />
+          <Ionicons name="add" size={24} color="#1E40AF" />
           <Text style={styles.createButtonText}>
             {isCreating ? "CREATING..." : "START NEW WORKOUT"}
           </Text>
@@ -107,7 +107,7 @@ export default function WorkoutsScreen() {
 
         {workouts.length === 0 ? (
           <View style={styles.emptyState}>
-            <Ionicons name="barbell-outline" size={64} color="#333" />
+            <Ionicons name="barbell-outline" size={64} color="#9CA3AF" />
             <Text style={styles.emptyTitle}>NO WORKOUTS YET</Text>
             <Text style={styles.emptySubtitle}>
               Start your first workout to begin tracking your progress
@@ -162,7 +162,7 @@ export default function WorkoutsScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#000",
+    backgroundColor: "#FFFFFF",
   },
   loadingContainer: {
     flex: 1,
@@ -170,7 +170,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   loadingText: {
-    color: "#FF6B35",
+    color: "#1E40AF",
     fontSize: 18,
     fontWeight: "bold",
   },
@@ -182,13 +182,13 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 32,
     fontWeight: "900",
-    color: "#FF6B35",
+    color: "#1E40AF",
     letterSpacing: 2,
   },
   subtitle: {
     fontSize: 14,
     fontWeight: "600",
-    color: "#666",
+    color: "#6B7280",
     letterSpacing: 1,
     marginTop: 4,
   },
@@ -200,22 +200,30 @@ const styles = StyleSheet.create({
   },
   statCard: {
     flex: 1,
-    backgroundColor: "#111",
+    backgroundColor: "#F8FAFC",
     borderRadius: 16,
     padding: 20,
     alignItems: "center",
     borderWidth: 1,
-    borderColor: "#222",
+    borderColor: "#E2E8F0",
+    shadowColor: "#000000",
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.05,
+    shadowRadius: 8,
+    elevation: 2,
   },
   statNumber: {
     fontSize: 24,
     fontWeight: "900",
-    color: "#FF6B35",
+    color: "#1E40AF",
   },
   statLabel: {
     fontSize: 10,
     fontWeight: "600",
-    color: "#666",
+    color: "#6B7280",
     marginTop: 4,
     letterSpacing: 1,
   },
@@ -223,17 +231,27 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "#FF6B35",
+    backgroundColor: "rgba(30, 64, 175, 0.1)",
     marginHorizontal: 24,
-    borderRadius: 16,
-    paddingVertical: 20,
+    borderRadius: 20,
+    paddingVertical: 24,
     marginBottom: 32,
     gap: 8,
+    borderWidth: 1,
+    borderColor: "rgba(30, 64, 175, 0.2)",
+    shadowColor: "#1E40AF",
+    shadowOffset: {
+      width: 0,
+      height: 8,
+    },
+    shadowOpacity: 0.15,
+    shadowRadius: 16,
+    elevation: 8,
   },
   createButtonText: {
     fontSize: 16,
     fontWeight: "900",
-    color: "#000",
+    color: "#1E40AF",
     letterSpacing: 1,
   },
   sectionHeader: {
@@ -243,7 +261,7 @@ const styles = StyleSheet.create({
   sectionTitle: {
     fontSize: 16,
     fontWeight: "900",
-    color: "#FFF",
+    color: "#1A1A1A",
     letterSpacing: 1,
   },
   emptyState: {
@@ -254,13 +272,13 @@ const styles = StyleSheet.create({
   emptyTitle: {
     fontSize: 18,
     fontWeight: "900",
-    color: "#FFF",
+    color: "#1A1A1A",
     marginTop: 16,
     letterSpacing: 1,
   },
   emptySubtitle: {
     fontSize: 14,
-    color: "#666",
+    color: "#6B7280",
     textAlign: "center",
     marginTop: 8,
     lineHeight: 20,
@@ -271,11 +289,19 @@ const styles = StyleSheet.create({
     paddingBottom: 100,
   },
   workoutCard: {
-    backgroundColor: "#111",
+    backgroundColor: "#FFFFFF",
     borderRadius: 16,
     padding: 20,
     borderWidth: 1,
-    borderColor: "#222",
+    borderColor: "#E2E8F0",
+    shadowColor: "#000000",
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.05,
+    shadowRadius: 8,
+    elevation: 2,
   },
   workoutHeader: {
     flexDirection: "row",
@@ -286,7 +312,7 @@ const styles = StyleSheet.create({
   workoutName: {
     fontSize: 16,
     fontWeight: "700",
-    color: "#FFF",
+    color: "#1A1A1A",
     flex: 1,
   },
   statusBadge: {
@@ -295,10 +321,10 @@ const styles = StyleSheet.create({
     borderRadius: 8,
   },
   completedBadge: {
-    backgroundColor: "#22C55E20",
+    backgroundColor: "#1E40AF",
   },
   incompleteBadge: {
-    backgroundColor: "#FF6B3520",
+    backgroundColor: "#F59E0B",
   },
   statusText: {
     fontSize: 10,
@@ -306,14 +332,14 @@ const styles = StyleSheet.create({
     letterSpacing: 1,
   },
   completedText: {
-    color: "#22C55E",
+    color: "#FFFFFF",
   },
   incompleteText: {
-    color: "#FF6B35",
+    color: "#FFFFFF",
   },
   workoutDate: {
     fontSize: 12,
-    color: "#666",
+    color: "#6B7280",
     marginBottom: 16,
   },
   workoutStats: {
@@ -326,11 +352,11 @@ const styles = StyleSheet.create({
   workoutStatNumber: {
     fontSize: 18,
     fontWeight: "700",
-    color: "#FF6B35",
+    color: "#1E40AF",
   },
   workoutStatLabel: {
     fontSize: 10,
-    color: "#666",
+    color: "#6B7280",
     marginTop: 2,
   },
 });

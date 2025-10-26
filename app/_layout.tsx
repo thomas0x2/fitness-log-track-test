@@ -13,14 +13,23 @@ export default function RootLayout() {
         screenOptions={{
           headerShown: false,
           tabBarStyle: {
-            backgroundColor: "#000",
-            borderTopWidth: 0,
+            backgroundColor: "#FFFFFF",
+            borderTopWidth: 1,
+            borderTopColor: "#E2E8F0",
             height: 90,
             paddingBottom: 30,
             paddingTop: 10,
+            shadowColor: "#000000",
+            shadowOffset: {
+              width: 0,
+              height: -2,
+            },
+            shadowOpacity: 0.05,
+            shadowRadius: 8,
+            elevation: 8,
           },
-          tabBarActiveTintColor: "#FF6B35",
-          tabBarInactiveTintColor: "#666",
+          tabBarActiveTintColor: "#1E40AF",
+          tabBarInactiveTintColor: "#6B7280",
           tabBarLabelStyle: {
             fontSize: 12,
             fontWeight: "600",

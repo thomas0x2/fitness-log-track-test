@@ -72,7 +72,7 @@ export default function ProfileScreen() {
         {/* Profile Card */}
         <View style={styles.profileCard}>
           <View style={styles.avatar}>
-            <Ionicons name="person" size={48} color="#FF6B35" />
+            <Ionicons name="person" size={48} color="#1E40AF" />
           </View>
           <Text style={styles.userName}>FITNESS WARRIOR</Text>
           <Text style={styles.userLevel}>Level {Math.floor(stats.totalWorkouts / 5) + 1}</Text>
@@ -147,26 +147,26 @@ export default function ProfileScreen() {
           
           <TouchableOpacity style={styles.menuItem} onPress={handleSettingsPress}>
             <View style={styles.menuIcon}>
-              <Ionicons name="settings" size={20} color="#FF6B35" />
+              <Ionicons name="settings" size={20} color="#1E40AF" />
             </View>
             <Text style={styles.menuText}>Settings</Text>
-            <Ionicons name="chevron-forward" size={20} color="#666" />
+            <Ionicons name="chevron-forward" size={20} color="#6B7280" />
           </TouchableOpacity>
 
           <TouchableOpacity style={styles.menuItem} onPress={handleExportPress}>
             <View style={styles.menuIcon}>
-              <Ionicons name="download" size={20} color="#FF6B35" />
+              <Ionicons name="download" size={20} color="#1E40AF" />
             </View>
             <Text style={styles.menuText}>Export Data</Text>
-            <Ionicons name="chevron-forward" size={20} color="#666" />
+            <Ionicons name="chevron-forward" size={20} color="#6B7280" />
           </TouchableOpacity>
 
           <TouchableOpacity style={styles.menuItem} onPress={handleSharePress}>
             <View style={styles.menuIcon}>
-              <Ionicons name="share" size={20} color="#FF6B35" />
+              <Ionicons name="share" size={20} color="#1E40AF" />
             </View>
             <Text style={styles.menuText}>Share Progress</Text>
-            <Ionicons name="chevron-forward" size={20} color="#666" />
+            <Ionicons name="chevron-forward" size={20} color="#6B7280" />
           </TouchableOpacity>
         </View>
 
@@ -183,7 +183,7 @@ export default function ProfileScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#000",
+    backgroundColor: "#FFFFFF",
   },
   loadingContainer: {
     flex: 1,
@@ -191,7 +191,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   loadingText: {
-    color: "#FF6B35",
+    color: "#1E40AF",
     fontSize: 18,
     fontWeight: "bold",
   },
@@ -203,31 +203,39 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 32,
     fontWeight: "900",
-    color: "#FF6B35",
+    color: "#1E40AF",
     letterSpacing: 2,
   },
   subtitle: {
     fontSize: 14,
     fontWeight: "600",
-    color: "#666",
+    color: "#6B7280",
     letterSpacing: 1,
     marginTop: 4,
   },
   profileCard: {
-    backgroundColor: "#111",
+    backgroundColor: "#F8FAFC",
     marginHorizontal: 24,
     borderRadius: 16,
     padding: 32,
     alignItems: "center",
     marginBottom: 24,
     borderWidth: 1,
-    borderColor: "#222",
+    borderColor: "#E2E8F0",
+    shadowColor: "#000000",
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.05,
+    shadowRadius: 8,
+    elevation: 2,
   },
   avatar: {
     width: 80,
     height: 80,
     borderRadius: 40,
-    backgroundColor: "#222",
+    backgroundColor: "#E2E8F0",
     justifyContent: "center",
     alignItems: "center",
     marginBottom: 16,
@@ -235,12 +243,12 @@ const styles = StyleSheet.create({
   userName: {
     fontSize: 20,
     fontWeight: "900",
-    color: "#FFF",
+    color: "#1A1A1A",
     letterSpacing: 1,
   },
   userLevel: {
     fontSize: 14,
-    color: "#FF6B35",
+    color: "#1E40AF",
     fontWeight: "600",
     marginTop: 4,
   },
@@ -254,21 +262,29 @@ const styles = StyleSheet.create({
   statBox: {
     flex: 1,
     minWidth: "45%",
-    backgroundColor: "#111",
+    backgroundColor: "#F8FAFC",
     borderRadius: 12,
     padding: 16,
     alignItems: "center",
     borderWidth: 1,
-    borderColor: "#222",
+    borderColor: "#E2E8F0",
+    shadowColor: "#000000",
+    shadowOffset: {
+      width: 0,
+      height: 1,
+    },
+    shadowOpacity: 0.03,
+    shadowRadius: 4,
+    elevation: 1,
   },
   statNumber: {
     fontSize: 20,
     fontWeight: "900",
-    color: "#FF6B35",
+    color: "#1E40AF",
   },
   statLabel: {
     fontSize: 10,
-    color: "#666",
+    color: "#6B7280",
     marginTop: 4,
     textAlign: "center",
   },
@@ -279,7 +295,7 @@ const styles = StyleSheet.create({
   sectionTitle: {
     fontSize: 16,
     fontWeight: "900",
-    color: "#FFF",
+    color: "#1A1A1A",
     letterSpacing: 1,
     marginBottom: 16,
   },
@@ -289,17 +305,25 @@ const styles = StyleSheet.create({
     gap: 12,
   },
   badge: {
-    backgroundColor: "#111",
+    backgroundColor: "#F8FAFC",
     borderRadius: 12,
     padding: 16,
     alignItems: "center",
     minWidth: 100,
     borderWidth: 1,
-    borderColor: "#222",
+    borderColor: "#E2E8F0",
+    shadowColor: "#000000",
+    shadowOffset: {
+      width: 0,
+      height: 1,
+    },
+    shadowOpacity: 0.03,
+    shadowRadius: 4,
+    elevation: 1,
   },
   badgeText: {
     fontSize: 10,
-    color: "#FFF",
+    color: "#1A1A1A",
     fontWeight: "600",
     marginTop: 8,
     textAlign: "center",
@@ -311,18 +335,26 @@ const styles = StyleSheet.create({
   menuItem: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#111",
+    backgroundColor: "#F8FAFC",
     borderRadius: 12,
     padding: 16,
     marginBottom: 8,
     borderWidth: 1,
-    borderColor: "#222",
+    borderColor: "#E2E8F0",
+    shadowColor: "#000000",
+    shadowOffset: {
+      width: 0,
+      height: 1,
+    },
+    shadowOpacity: 0.03,
+    shadowRadius: 4,
+    elevation: 1,
   },
   menuIcon: {
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: "#222",
+    backgroundColor: "#E2E8F0",
     justifyContent: "center",
     alignItems: "center",
     marginRight: 16,
@@ -331,7 +363,7 @@ const styles = StyleSheet.create({
     flex: 1,
     fontSize: 16,
     fontWeight: "600",
-    color: "#FFF",
+    color: "#1A1A1A",
   },
   appInfo: {
     alignItems: "center",
@@ -340,12 +372,12 @@ const styles = StyleSheet.create({
   appInfoText: {
     fontSize: 12,
     fontWeight: "700",
-    color: "#FF6B35",
+    color: "#1E40AF",
     letterSpacing: 1,
   },
   appInfoSubtext: {
     fontSize: 10,
-    color: "#666",
+    color: "#6B7280",
     marginTop: 4,
   },
 });

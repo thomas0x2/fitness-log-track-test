@@ -132,7 +132,7 @@ export default function WorkoutDetailScreen() {
         {/* Header */}
         <View style={styles.header}>
           <TouchableOpacity onPress={() => router.back()} style={styles.backButton}>
-            <Ionicons name="arrow-back" size={24} color="#FF6B35" />
+            <Ionicons name="arrow-back" size={24} color="#1E40AF" />
           </TouchableOpacity>
           <View style={styles.headerContent}>
             <Text style={styles.title}>{workout.name}</Text>
@@ -217,7 +217,7 @@ export default function WorkoutDetailScreen() {
                 style={styles.addSetButton}
                 onPress={() => addSet(exercise._id)}
               >
-                <Ionicons name="add" size={16} color="#FF6B35" />
+                <Ionicons name="add" size={16} color="#1E40AF" />
                 <Text style={styles.addSetText}>Add Set</Text>
               </TouchableOpacity>
             </View>
@@ -257,7 +257,7 @@ export default function WorkoutDetailScreen() {
               style={styles.addExerciseButton}
               onPress={() => setShowAddExercise(true)}
             >
-              <Ionicons name="add" size={20} color="#FF6B35" />
+              <Ionicons name="add" size={20} color="#1E40AF" />
               <Text style={styles.addExerciseText}>Add Exercise</Text>
             </TouchableOpacity>
           )}
@@ -269,7 +269,7 @@ export default function WorkoutDetailScreen() {
             style={styles.completeButton}
             onPress={handleCompleteWorkout}
           >
-            <Ionicons name="checkmark-circle" size={24} color="#000" />
+            <Ionicons name="checkmark-circle" size={24} color="#FFFFFF" />
             <Text style={styles.completeButtonText}>COMPLETE WORKOUT</Text>
           </TouchableOpacity>
         )}
@@ -283,7 +283,7 @@ export default function WorkoutDetailScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#000",
+    backgroundColor: "#FFFFFF",
   },
   loadingContainer: {
     flex: 1,
@@ -291,7 +291,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   loadingText: {
-    color: "#FF6B35",
+    color: "#1E40AF",
     fontSize: 18,
     fontWeight: "bold",
   },
@@ -311,11 +311,11 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 24,
     fontWeight: "900",
-    color: "#FFF",
+    color: "#1A1A1A",
   },
   subtitle: {
     fontSize: 14,
-    color: "#666",
+    color: "#6B7280",
     marginTop: 4,
   },
   statsContainer: {
@@ -326,22 +326,30 @@ const styles = StyleSheet.create({
   },
   statCard: {
     flex: 1,
-    backgroundColor: "#111",
+    backgroundColor: "#F8FAFC",
     borderRadius: 12,
     padding: 16,
     alignItems: "center",
     borderWidth: 1,
-    borderColor: "#222",
+    borderColor: "#E2E8F0",
+    shadowColor: "#000000",
+    shadowOffset: {
+      width: 0,
+      height: 1,
+    },
+    shadowOpacity: 0.03,
+    shadowRadius: 4,
+    elevation: 1,
   },
   statNumber: {
     fontSize: 20,
     fontWeight: "900",
-    color: "#FF6B35",
+    color: "#1E40AF",
   },
   statLabel: {
     fontSize: 10,
     fontWeight: "600",
-    color: "#666",
+    color: "#6B7280",
     marginTop: 4,
     letterSpacing: 1,
   },
@@ -351,22 +359,30 @@ const styles = StyleSheet.create({
   sectionTitle: {
     fontSize: 16,
     fontWeight: "900",
-    color: "#FFF",
+    color: "#1A1A1A",
     letterSpacing: 1,
     marginBottom: 16,
   },
   exerciseCard: {
-    backgroundColor: "#111",
+    backgroundColor: "#F8FAFC",
     borderRadius: 16,
     padding: 20,
     marginBottom: 16,
     borderWidth: 1,
-    borderColor: "#222",
+    borderColor: "#E2E8F0",
+    shadowColor: "#000000",
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.05,
+    shadowRadius: 8,
+    elevation: 2,
   },
   exerciseName: {
     fontSize: 18,
     fontWeight: "700",
-    color: "#FFF",
+    color: "#1A1A1A",
     marginBottom: 16,
   },
   setsHeader: {
@@ -375,12 +391,12 @@ const styles = StyleSheet.create({
     marginBottom: 12,
     paddingBottom: 8,
     borderBottomWidth: 1,
-    borderBottomColor: "#222",
+    borderBottomColor: "#E2E8F0",
   },
   setHeaderText: {
     fontSize: 12,
     fontWeight: "600",
-    color: "#666",
+    color: "#6B7280",
     flex: 1,
     textAlign: "center",
   },
@@ -392,32 +408,37 @@ const styles = StyleSheet.create({
   setNumber: {
     fontSize: 14,
     fontWeight: "600",
-    color: "#FFF",
+    color: "#1A1A1A",
     flex: 1,
     textAlign: "center",
   },
   setInput: {
     flex: 1,
-    backgroundColor: "#222",
+    backgroundColor: "#FFFFFF",
     borderRadius: 8,
     padding: 8,
-    color: "#FFF",
+    color: "#1A1A1A",
     textAlign: "center",
     fontSize: 14,
     fontWeight: "600",
     marginHorizontal: 4,
+    borderWidth: 1,
+    borderColor: "#E2E8F0",
   },
   checkButton: {
     flex: 1,
     height: 32,
     borderRadius: 8,
-    backgroundColor: "#222",
+    backgroundColor: "#FFFFFF",
     justifyContent: "center",
     alignItems: "center",
     marginHorizontal: 4,
+    borderWidth: 1,
+    borderColor: "#E2E8F0",
   },
   checkButtonCompleted: {
     backgroundColor: "#22C55E",
+    borderColor: "#22C55E",
   },
   addSetButton: {
     flexDirection: "row",
@@ -430,41 +451,51 @@ const styles = StyleSheet.create({
   addSetText: {
     fontSize: 14,
     fontWeight: "600",
-    color: "#FF6B35",
+    color: "#1E40AF",
   },
   addExerciseButton: {
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "#111",
+    backgroundColor: "#F8FAFC",
     borderRadius: 16,
     paddingVertical: 20,
     marginBottom: 24,
     gap: 8,
     borderWidth: 1,
-    borderColor: "#222",
+    borderColor: "#E2E8F0",
     borderStyle: "dashed",
   },
   addExerciseText: {
     fontSize: 16,
     fontWeight: "600",
-    color: "#FF6B35",
+    color: "#1E40AF",
   },
   addExerciseForm: {
-    backgroundColor: "#111",
+    backgroundColor: "#F8FAFC",
     borderRadius: 16,
     padding: 20,
     marginBottom: 24,
     borderWidth: 1,
-    borderColor: "#222",
+    borderColor: "#E2E8F0",
+    shadowColor: "#000000",
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.05,
+    shadowRadius: 8,
+    elevation: 2,
   },
   exerciseInput: {
-    backgroundColor: "#222",
+    backgroundColor: "#FFFFFF",
     borderRadius: 12,
     padding: 16,
-    color: "#FFF",
+    color: "#1A1A1A",
     fontSize: 16,
     marginBottom: 16,
+    borderWidth: 1,
+    borderColor: "#E2E8F0",
   },
   addExerciseButtons: {
     flexDirection: "row",
@@ -472,19 +503,21 @@ const styles = StyleSheet.create({
   },
   cancelButton: {
     flex: 1,
-    backgroundColor: "#333",
+    backgroundColor: "#F1F5F9",
     borderRadius: 12,
     paddingVertical: 12,
     alignItems: "center",
+    borderWidth: 1,
+    borderColor: "#E2E8F0",
   },
   cancelButtonText: {
     fontSize: 14,
     fontWeight: "600",
-    color: "#FFF",
+    color: "#64748B",
   },
   addButton: {
     flex: 1,
-    backgroundColor: "#FF6B35",
+    backgroundColor: "#1E40AF",
     borderRadius: 12,
     paddingVertical: 12,
     alignItems: "center",
@@ -492,7 +525,7 @@ const styles = StyleSheet.create({
   addButtonText: {
     fontSize: 14,
     fontWeight: "600",
-    color: "#000",
+    color: "#FFFFFF",
   },
   completeButton: {
     flexDirection: "row",
@@ -504,11 +537,19 @@ const styles = StyleSheet.create({
     paddingVertical: 20,
     marginTop: 24,
     gap: 8,
+    shadowColor: "#22C55E",
+    shadowOffset: {
+      width: 0,
+      height: 4,
+    },
+    shadowOpacity: 0.2,
+    shadowRadius: 8,
+    elevation: 4,
   },
   completeButtonText: {
     fontSize: 16,
     fontWeight: "900",
-    color: "#000",
+    color: "#FFFFFF",
     letterSpacing: 1,
   },
 });
